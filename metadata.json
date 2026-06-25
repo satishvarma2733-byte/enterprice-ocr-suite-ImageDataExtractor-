@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Bulk OCR Processor",
+  "description": "An enterprise-grade document workbench and bulk OCR processing pipeline for scanned records, supporting printed tables, deskewing, page rotation, handwriting normalization, and interactive review controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
